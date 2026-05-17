@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YashiPlayzzz ⚡ - Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden; /* Hide scroll for login page if we want it centered */
+        }
+        .login-page-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 2.5rem;
+            z-index: 10;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6), 0 0 40px rgba(191, 124, 243, 0.2);
+            animation: form-float 10s ease-in-out infinite;
+        }
+        @keyframes form-float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .auth-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .auth-input {
+            width: 100%;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            padding: 14px 18px;
+            border-radius: var(--radius-sm);
+            color: var(--text-strong);
+            font-size: 0.95rem;
+            font-family: 'Inter', sans-serif;
+            transition: var(--ease);
+            outline: none;
+        }
+        .auth-input:focus {
+            border-color: var(--purple-bright);
+            box-shadow: 0 0 15px var(--purple-glow);
+            background: rgba(255,255,255,0.06);
+        }
+        .auth-switch {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+        .auth-switch a {
+            color: var(--cyan);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--ease);
+        }
+        .auth-switch a:hover {
+            color: var(--purple-bright);
+            text-shadow: 0 0 10px var(--purple-glow);
+        }
+        .error-msg {
+            color: #ff4d4d;
+            background: rgba(255, 77, 77, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            text-align: center;
+            display: none;
+            margin-top: 1rem;
+            border: 1px solid rgba(255, 77, 77, 0.3);
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .back-btn {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            z-index: 100;
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            transition: var(--ease);
+            text-decoration: none;
+            background: rgba(255,255,255,0.05);
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 1px solid var(--border);
+        }
+        .back-btn:hover {
+            color: var(--purple-bright);
+            background: rgba(255,255,255,0.1);
+            border-color: var(--purple-bright);
+            box-shadow: 0 0 15px var(--purple-glow);
+            transform: translateX(-5px);
+        }
+    </style>
+</head>
+<body data-theme="dark">
+    <!-- Particles -->
+    <div id="particles-container"></div>
+    
+    <!-- 3D Floating Shapes Background -->
+    <div class="bg-shape shape-1" style="width: 400px; height: 400px; top: -100px; left: -100px;"></div>
+    <div class="bg-shape shape-2" style="width: 500px; height: 500px; bottom: -100px; right: -50px;"></div>
+    <div class="bg-shape shape-3" style="width: 250px; height: 250px; top: 40%; left: 30%;"></div>
+
+    <a href="index.html" class="back-btn" title="Back to Home"><i class="fas fa-arrow-left"></i></a>
+
+    <div class="login-page-container glass-card">
+        <!-- LOGIN VIEW -->
+        <div id="login-view">
+            <div class="section-header" style="margin-bottom: 1rem;">
+                <h2 class="gradient-text">Welcome Back <i class="fas fa-gamepad"></i></h2>
+                <p>Login to join the stream!</p>
+            </div>
+            
+            <button id="google-login-btn" class="btn google-btn" style="width: 100%; justify-content: center;">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="20" alt="Google">
+                Login with Google
+            </button>
+            <div id="login-error" class="error-msg"></div>
+
+        </div>
+    </div>
+
+    <script type="module" src="login.js"></script>
+</body>
+</html>

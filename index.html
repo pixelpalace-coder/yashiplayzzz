@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YashiPlayzzz ⚡ - Cyber chaos, clutch plays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&family=Sacramento&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-theme="dark">
+    <!-- AESTHETIC LOADER -->
+    <div id="cyber-loader">
+        <!-- Floating loader particles -->
+        <div class="loader-particle" style="--d: 0s; --x: 20%; --y: 90%;"></div>
+        <div class="loader-particle" style="--d: 1s; --x: 80%; --y: 70%;"></div>
+        <div class="loader-particle" style="--d: 1.5s; --x: 35%; --y: 85%;"></div>
+        <div class="loader-particle" style="--d: 0.5s; --x: 65%; --y: 95%;"></div>
+        <div class="loader-particle" style="--d: 2s; --x: 10%; --y: 60%;"></div>
+        <div class="loader-particle" style="--d: 0.8s; --x: 90%; --y: 80%;"></div>
+
+        <div class="loader-content">
+            <div class="glowing-ring">
+                <i class="fas fa-gamepad loader-icon"></i>
+            </div>
+            <div class="loader-text signature-text">YashiPlayzzz</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="particles-container"></div>
+
+    <header id="header">
+        <nav>
+            <div class="nav-indicator"></div>
+            <a href="index.html" class="logo">
+                <span class="signature-text">YashiPlayzzz</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#live">Live</a></li>
+                <li><a href="#instagram">Instagram</a></li>
+                <li><a href="#about">About</a></li>
+                <li id="auth-nav-item"><a href="login.html" class="login-btn" id="login-nav-btn"><span>Login</span>
+                        <i class="fas fa-bolt"></i></a></li>
+                <li id="user-nav-item" style="display: none; align-items: center; gap: 1rem;">
+                    <span id="user-email"
+                        style="font-weight: 700; color: var(--purple-bright); font-size: 0.85rem; letter-spacing: 0.5px;"></span>
+                    <a href="#" class="login-btn outline-btn" id="logout-btn"
+                        style="padding: 7px 16px; font-size: 0.75rem;">Logout</a>
+                </li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" title="Toggle Light/Dark Mode">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero visible">
+            <!-- 3D Floating Shapes Background -->
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+            <div class="bg-shape shape-3"></div>
+
+            <div class="hero-content">
+                <div class="hero-label">Content Creator · Streamer</div>
+                <h1 class="hero-title glitch" data-text="YashiPlayzzz">
+                    Yashi<span class="gradient-text">Playzzz</span>
+                    <!-- <span class="gamepad-icon"><i class="fas fa-bolt"></i></span> -->
+                </h1>
+                <p class="hero-subtitle">Beginner gamer sharing fun gameplay, epic moments &amp; fails. Valorant ·
+                    Minecraft · Phasmophobia — Hit Subscribe and join the journey!</p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="fas fa-gamepad"></i> Valorant</span>
+                    <span class="badge"><i class="fas fa-cube"></i> Minecraft</span>
+                    <span class="badge"><i class="fas fa-ghost"></i> Phasmophobia</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#live" class="btn neon-btn">Watch Live</a>
+                    <a href="#videos" class="btn outline-btn">Latest Videos</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-num" id="yt-sub-count">--</div>
+                        <div class="hero-stat-label">Subscribers</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">Live</div>
+                        <div class="hero-stat-label">Streams</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-num">3+</div>
+                        <div class="hero-stat-label">Games</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="assets/anime_gamer_girl.png" alt="Yashi Play Gamer Girl" class="hero-img">
+            </div>
+        </section>
+
+        <!-- About Section (Moved to Top) -->
+        <section id="about" class="about-top">
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <img src="assets/about_setup.png"
+                        alt="My Cozy Gaming Setup" class="about-img glass-card">
+                </div>
+                <div class="glass-card about-card">
+                    <div class="section-header" style="text-align: left;">
+                        <span class="tag">About Me</span>
+                        <h2 class="gradient-text">Welcome to My World <i class="fas fa-gamepad"></i></h2>
+                    </div>
+                    <div class="about-content" id="bio-container">
+                        <p>I'm a beginner gamer sharing fun gameplay, epic moments, and hilarious fails. <i
+                                class="fas fa-headphones"></i></p>
+                        <p style="margin-top:1rem;">Streaming games like <strong class="highlight">Valorant</strong>,
+                            Minecraft, and Phasmophobia. My goal is to grow with my community from beginner to pro! <i
+                                class="fas fa-rocket"></i>
+                        </p>
+                        <p style="margin-top:1rem; color: var(--text-muted);">
+                            <i class="fas fa-bell"></i> New videos regularly · <i class="fas fa-headphones"></i> Best
+                            with headphones · <i class="fas fa-heart"></i> Join the journey
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Valorant Banner Divider -->
+        <div class="section-banner">
+            <img src="assets/valorant_banner.png" alt="Valorant Banner" class="banner-img">
+        </div>
+
+        <!-- Live Section -->
+        <section id="live" class="no-observe" style="display: none;">
+            <div class="section-header">
+                <h2 class="gradient-text"><i class="fas fa-circle"
+                        style="font-size: 0.6em; vertical-align: middle; color: #ff4d4d; margin-right: 10px;"></i>LIVE
+                    NOW</h2>
+                <h3 id="live-title">Stream Title</h3>
+            </div>
+            <div id="live-player" class="glass-card">
+                <!-- YouTube Embed -->
+            </div>
+        </section>
+
+        <!-- Videos Section -->
+        <section id="videos">
+            <div class="section-header">
+                <span class="tag">Content</span>
+                <h2 class="gradient-text">Latest Uploads <i class="fas fa-video"></i></h2>
+                <p>Recent highlights from the channel</p>
+            </div>
+            <div id="video-container" class="video-grid">
+                <!-- Dynamically injected -->
+            </div>
+
+            <div class="section-header" style="margin-top: 5rem;">
+                <span class="tag">Quick Clips</span>
+                <h2 class="gradient-text">Shorts <i class="fas fa-bolt"></i></h2>
+                <p>Fast-paced moments in under 60 seconds</p>
+            </div>
+            <div id="shorts-container" class="shorts-grid"
+                style="display: flex; gap: 1.25rem; overflow-x: auto; padding-bottom: 1.5rem;">
+                <!-- Dynamically injected -->
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule">
+            <div class="section-header">
+                <span class="tag">Go Live</span>
+                <h2 class="gradient-text">Stream Schedule <i class="fas fa-calendar-alt"></i></h2>
+                <p>I'm live regularly — catch the night vibes!</p>
+            </div>
+            <div class="schedule-grid" style="display: flex; justify-content: center;">
+                <div class="schedule-card glass-card" style="max-width: 500px; width: 100%; text-align: center;">
+                    <div class="schedule-day">Regular Nights</div>
+                    <div class="schedule-game"><i class="fas fa-moon"></i> Night Stream</div>
+                    <div class="schedule-time">8:00 PM – 10:00 PM</div>
+                    <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">
+                        No fixed schedule, but I usually start streaming between 8 to 10 PM almost every night!
+                    </p>
+                    <span class="schedule-badge live-badge" style="margin-top: 1rem; display: inline-block;"><i
+                            class="fas fa-circle"></i> Daily</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gear Section -->
+        <section id="gear">
+            <div class="section-header">
+                <span class="tag">Setup</span>
+                <h2 class="gradient-text">My Gear <i class="fas fa-desktop"></i></h2>
+                <p>The setup powering the streams</p>
+            </div>
+            <div class="gear-grid">
+                <div class="gear-card glass-card">
+                    <div class="gear-icon"><i class="fas fa-desktop"></i></div>
+                    <div class="gear-info">
+                        <div class="gear-category">Laptop</div>
+                        <div class="gear-name">HP Victus 15</div>
+                        <div class="gear-spec">RTX 4050 · Ryzen 7 7445HS · 16GB RAM</div>
+                    </div>
+                </div>
+                <div class="gear-card glass-card">
+                    <div class="gear-icon"><i class="fas fa-headphones"></i></div>
+                    <div class="gear-info">
+                        <div class="gear-category">Audio</div>
+                        <div class="gear-name">Gaming Headset</div>
+                        <div class="gear-spec">7.1 Surround Sound</div>
+                    </div>
+                </div>
+                <!-- <div class="gear-card glass-card">
+                    <div class="gear-icon"><i class="fas fa-mouse"></i></div>
+                    <div class="gear-info">
+                        <div class="gear-category">Mouse</div>
+                        <div class="gear-name">Gaming Mouse</div>
+                        <div class="gear-spec">16000 DPI · Wireless</div>
+                    </div>
+                </div>
+                <div class="gear-card glass-card">
+                    <div class="gear-icon"><i class="fas fa-microphone"></i></div>
+                    <div class="gear-info">
+                        <div class="gear-category">Mic</div>
+                        <div class="gear-name">Condenser Mic</div>
+                        <div class="gear-spec">Studio Quality · USB</div>
+                    </div>
+                </div>
+                <div class="gear-card glass-card">
+                    <div class="gear-icon"><i class="fas fa-tv"></i></div>
+                    <div class="gear-info">
+                        <div class="gear-category">Monitor</div>
+                        <div class="gear-name">Gaming Monitor</div>
+                        <div class="gear-spec">144Hz · 1080p · IPS</div>
+                    </div> -->
+            </div>
+            </div>
+        </section>
+
+        <!-- Instagram Section -->
+        <section id="instagram">
+            <div class="section-header">
+                <span class="tag">Social</span>
+                <h2 class="gradient-text">Instagram <i class="fab fa-instagram"></i></h2>
+                <p>Behind the stream</p>
+            </div>
+            <div class="instagram-embed-grid">
+                <!-- Embeds -->
+            </div>
+            <div class="view-more-container">
+                <a href="https://www.instagram.com/yashiplayzzz/" target="_blank" class="btn outline-btn">Follow
+                    @yashiplayzzz</a>
+            </div>
+            <script async src="https://www.instagram.com/embed.js"></script>
+        </section>
+
+
+
+        <!-- Social Links -->
+        <section id="social" style="position: relative;">
+            <div class="social-container glass-card">
+                <span class="tag">Community</span>
+                <h2 class="gradient-text">Join the Network <i class="fas fa-share-nodes"></i></h2>
+                <p>Follow the stream on every platform</p>
+                <div class="social-buttons" style="margin-top: 2rem;">
+                    <a href="https://discord.gg/j3ETTF9xdX" target="_blank" class="social-btn discord-link"><i
+                            class="fab fa-discord"></i> Discord</a>
+                    <a href="https://www.instagram.com/yashiplayzzz/" target="_blank"
+                        class="social-btn instagram-link"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://www.youtube.com/@yashiplayzzz" target="_blank" class="social-btn youtube-link"><i
+                            class="fab fa-youtube"></i> YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <span class="signature-text">YashiPlayzzz</span>
+                    <p>Content creator · Gamer · Streamer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#videos">Videos</a>
+                    <a href="#schedule">Schedule</a>
+                    <a href="#about">About</a>
+                </div>
+                <div class="footer-copy">
+                    © 2025 YashiPlayzzz. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Admin Button -->
+    <div id="admin-toggle-container" style="display: none;">
+        <button id="toggle-admin-btn" class="btn neon-btn admin-fab"><i class="fas fa-cog"></i> Admin</button>
+    </div>
+
+    <!-- Modals -->
+    <div id="auth-modal" class="modal-overlay">
+        <div class="modal-container glass-card">
+            <button id="close-modal" class="close-btn">&times;</button>
+
+            <div id="login-form-container">
+                <h2 class="gradient-text">Login <i class="fas fa-gamepad"></i></h2>
+                <p class="modal-subtitle">Welcome back, gamer!</p>
+
+                <button id="google-login-btn" class="btn google-btn">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="20"
+                        alt="Google">
+                    Login with Google
+                </button>
+
+                <div class="divider"
+                    style="margin: 1.5rem 0; text-align: center; color: var(--text-muted); font-size: 0.8rem;">OR</div>
+
+                <form id="login-form">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <button type="submit" class="btn neon-btn">Login</button>
+                </form>
+                <p class="auth-switch">New here? <a href="#" id="show-signup">Sign up now</a></p>
+            </div>
+
+            <div id="signup-form-container" style="display: none;">
+                <h2 class="gradient-text">Sign Up <i class="fas fa-robot"></i></h2>
+                <p class="modal-subtitle">Join the Cyber Squad!</p>
+                <form id="signup-form">
+                    <input type="email" id="signup-email" placeholder="Email" required>
+                    <input type="password" id="signup-password" placeholder="Password" required>
+                    <button type="submit" class="btn neon-btn">Create Account</button>
+                </form>
+                <p class="auth-switch">Already have an account? <a href="#" id="show-login">Login here</a></p>
+            </div>
+
+            <div id="auth-error" class="error-msg"
+                style="display: none; color: #ff4d4d; margin-top: 1rem; font-size: 0.85rem;"></div>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" class="modal-overlay">
+        <div class="modal-container glass-card admin-modal" style="max-width: 800px;">
+            <button id="close-admin" class="close-btn">&times;</button>
+            <h2 class="gradient-text">Admin Dashboard <i class="fas fa-cog"></i></h2>
+            <div class="admin-grid">
+                <div class="admin-card glass-card">
+                    <h3>Featured Video ID</h3>
+                    <input type="text" id="featured-video-input">
+                    <button id="save-featured-btn" class="btn neon-btn">Save</button>
+                </div>
+                <div class="admin-card glass-card">
+                    <h3>Edit Bio</h3>
+                    <textarea id="bio-edit-input" rows="4"></textarea>
+                    <button id="save-bio-btn" class="btn neon-btn">Save</button>
+                </div>
+                <div class="admin-card glass-card">
+                    <h3>Live Override</h3>
+                    <p id="live-override-status">OFF</p>
+                    <button id="toggle-live-override" class="btn outline-btn">Toggle</button>
+                </div>
+                <div class="admin-card glass-card" style="grid-column: 1 / -1;">
+                    <h3>Manage Instagram Feed (Paste URLs)</h3>
+                    <textarea id="insta-feed-input" rows="4"
+                        placeholder="Enter Instagram URLs separated by commas..."></textarea>
+                    <button id="save-insta-btn" class="btn neon-btn">Update Feed</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
